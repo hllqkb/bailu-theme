@@ -25,6 +25,14 @@ The canonical values are in [`palette.json`](palette.json).
 - `iterm2/bailu-paper.itermcolors`, `iterm2/bailu-ink.itermcolors`: iTerm2 color presets (Profiles, Colors, Color Presets, Import).
 - `claude-code/bailu.json`, `claude-code/bailu-night.json`: Claude Code custom themes. Copy to `~/.claude/themes/` and pick them in `/theme`.
 
+## Screenshots
+
+Claude Code with the prismantis `bailu-light` theme in iTerm2 (`bailu-paper`, LXGW WenKai Mono):
+
+![Code block](screenshots/prismantis-code.png)
+![Tables](screenshots/prismantis-tables.png)
+![Task list and prose](screenshots/prismantis-lists.png)
+
 ## License
 
 [MIT](LICENSE)
