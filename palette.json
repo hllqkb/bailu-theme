@@ -1,0 +1,40 @@
+{
+  "name": "Bailu",
+  "license": "MIT",
+  "paper": {
+    "description": "Bailu Paper (白鹭·宣纸), the light variant: ink on warm rice paper with a vermilion seal accent",
+    "background": "#f6f1e7",
+    "surface": "#ede5d6",
+    "border": "#ddd3c2",
+    "selection": "#e3d8c3",
+    "foreground": "#22201c",
+    "muted": "#6b665c",
+    "subtle": "#8f897d",
+    "vermilion": "#b5432f",
+    "vermilionDeep": "#8f3322",
+    "indigo": "#2f5d7c",
+    "indigoDeep": "#24485f",
+    "ochre": "#8a6414",
+    "olive": "#4f6b2a",
+    "plum": "#6b4a6e",
+    "crimson": "#a3263a",
+    "diffAddedBackground": "#e3ead2",
+    "diffRemovedBackground": "#f3dcd6"
+  },
+  "ink": {
+    "description": "Bailu Ink (白鹭·夜墨), the dark variant",
+    "background": "#1b1a17",
+    "surface": "#26241f",
+    "border": "#3a3730",
+    "selection": "#3a3630",
+    "foreground": "#ece5d6",
+    "muted": "#a39d90",
+    "subtle": "#77726a",
+    "vermilion": "#d9654e",
+    "indigo": "#7fa8c4",
+    "ochre": "#d4a94a",
+    "olive": "#93b267",
+    "plum": "#b393b6",
+    "crimson": "#e0707f"
+  }
+}
